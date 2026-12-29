@@ -34,6 +34,8 @@
 | 저장소 | 폴더 | 올리는 것 |
 |---|---|---|
 | `tin-tumult` | `%USERPROFILE%\OneDrive\Documents\TinTumult` | 깡통난장 문서와 `src/`의 스크립트. `backup/`과 플레이스 파일은 제외 |
+| `crumble-climb` | `%USERPROFILE%\OneDrive\Documents\RobloxGames\obby-platformer` | 와르르 타워(로블록스 타워 오비)의 계획서, 조사 메모, `src/`의 스크립트. 플레이스 파일은 제외 |
+| `disc-duels` | `%USERPROFILE%\OneDrive\Documents\RobloxGames\battle-action` | 원반 결투(로블록스 대전 게임)의 계획서, 조사 메모, `src/`의 스크립트. 플레이스 파일은 제외 |
 | `maltu-skill` | `%USERPROFILE%\.claude\skills\maltu` | 말투 스킬 |
 | `claude-config` | `%USERPROFILE%\OneDrive\Documents\claude-config` | 이 파일의 사본과 설치 스크립트. 이 파일을 고치면 그 폴더에서 `bash sync.sh`를 돌린 뒤 올린다 (계정 경로를 지운 사본을 만든다) |
 
