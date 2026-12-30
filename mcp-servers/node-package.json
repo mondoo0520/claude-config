@@ -1,0 +1,1 @@
+{"name":"mcp-servers-node","private":true,"description":"MCP servers installed for Claude (pinned versions)","dependencies":{"@playwright/mcp":"0.0.88","@wonderwhy-er/desktop-commander":"0.3.9","kordoc":"4.26.30","unity-mcp-cli":"2.4.0"}}
