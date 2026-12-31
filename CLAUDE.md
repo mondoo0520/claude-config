@@ -63,6 +63,7 @@
 | `disc-duels` | `%USERPROFILE%\OneDrive\Documents\RobloxGames\battle-action` | 원반 결투(로블록스 대전 게임)의 계획서, 조사 메모, `src/`의 스크립트. 플레이스 파일은 제외 |
 | `maltu-skill` | `%USERPROFILE%\.claude\skills\maltu` | 말투 스킬 |
 | `claude-config` | `%USERPROFILE%\OneDrive\Documents\claude-config` | 이 파일의 사본과 설치 스크립트. 이 파일을 고치면 그 폴더에서 `bash sync.sh`를 돌린 뒤 올린다 (계정 경로를 지운 사본을 만든다) |
+| `editmold` | 이 PC에 폴더 없음 | 편집 파일을 AI용 템플릿으로 바꾸는 도구. 코드는 사이드 프로젝트 세션(클라우드)이 만들고 올린다. 2026-12-31에 사용자 말("공개로 만들어")로 빈 공개 저장소만 만들었다 |
 
 - 올리기 전에 매번 걸러낸다. 아래는 공개 저장소에 올리지 않는다.
   - 비밀번호, API 키, 토큰, 쿠키, `.env`, 인증 파일
