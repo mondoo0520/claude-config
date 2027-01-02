@@ -13,6 +13,7 @@
 | `ai-game-developer` | Unity 에디터 제어 (IvanMurzak Unity-MCP) | 플러그인 2.4.0, 서버 9.7.3 | Unity가 직접 띄운다. 주소 `http://localhost:28207/p/5fd0d59c` |
 | `UnityMCP` | Unity 에디터 제어 (CoplayDev) | 10.4.0 | `unity\Scripts\mcp-for-unity.exe --transport stdio` |
 | `blender` | Blender 제어 | | `blender-env\Scripts\blender-mcp.exe` |
+| `buadive` | 윈도우 앱 UI 조작 (빠름, BUA Dive) | 6.0.1 | `%LOCALAPPDATA%\Programs\BUA Dive\buadive.exe mcp` |
 
 npm 패키지는 `node\package.json`에 버전을 고정했다. 올릴 때는 그 폴더에서 `npm install --save-exact <패키지>@<버전>`을 돌린다.
 
@@ -34,6 +35,9 @@ uv pip install --python "$USERPROFILE\\mcp-servers\\windows-mcp\\Scripts\\python
 - Desktop Commander의 `npx @wonderwhy-er/desktop-commander@latest setup`은 돌리지 않는다. 그 스크립트는 설정을 쓴 뒤 Claude 앱을 강제로 껐다 켠다 (`taskkill /F`). 돌아가던 세션이 전부 끊긴다. 설정은 아래처럼 손으로 넣는다.
 - Windows-MCP 0.9는 `uvx windows-mcp`만으로는 안 뜬다. `serve`를 붙인다.
 - npm 11은 패키지의 설치 스크립트를 기본으로 막는다. 그래서 Desktop Commander가 쓰는 puppeteer의 Chrome은 내려받지 않았다 (Markdown을 PDF로 쓰는 기능만 빠진다).
+
+- BUA Dive는 이 폴더가 아니라 자체 설치 파일로 깔린다. GitHub `AliSharjeell/BUADive` 릴리스의 `BUA-Dive-Setup.exe`를 받아 SHA-256을 맞춰 보고, 사용자 터미널에서 실행한다 (앱 안에서 실행하면 AppData 사본에 깔릴 수 있다).
+- `buadive connect claude`는 이 PC에서 아무 말 없이 등록이 안 남았다. `claude mcp add -s user buadive -- "%LOCALAPPDATA%\Programs\BUA Dive\buadive.exe" mcp`로 등록한다.
 
 ## 사용 통계 끄기
 
